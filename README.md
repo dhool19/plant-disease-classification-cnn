@@ -34,6 +34,18 @@ To retrain a model, download the dataset, open the notebook for the crop you wan
 4. **Inference** loads the saved models in FastAPI. The API selects the model for the requested crop and returns the predicted class and confidence score.
 5. **Web interface** lets users select a crop, upload a leaf image, and view the prediction.
 
+## Results
+
+Here are a few examples classifying different leaf images with confidence:
+
+### Potato - Early Blight
+![Potato Early Blight Prediction](screenshots/potato-early-blight-result.png)
+
+### Bell Pepper - Bacterial Spot
+![Bell Pepper Bacterial Spot Prediction](screenshots/bell-pepper-bacterial-spot-result.png)
+
+### Bell Pepper - Healthy
+![Bell Pepper Healthy Prediction](screenshots/bell-pepper-healthy-result.png)
 
 ## Installation and Local Setup
 
